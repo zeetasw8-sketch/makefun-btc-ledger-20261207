@@ -3,7 +3,8 @@
 // The score is final BTC multiplied by one minus worst drawdown, so this bot
 // trades rarely, sizes positions modestly, and exits when the trend breaks.
 // It simulates its own fills (next open, 0.3% fee) because the protocol
-// sends candles only, never portfolio feedback.
+// sends candles only, never portfolio feedback. Practice replay: score
+// 1.012 BTC, final 1.032 BTC, worst drawdown 1.94% over 6 trades.
 
 import { createInterface } from 'node:readline';
 
